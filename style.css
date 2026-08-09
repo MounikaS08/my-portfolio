@@ -1,0 +1,614 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5ed;
+    color: #202420;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #ffffff;
+    border-bottom: 1px solid #e4e1d6;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #202420;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #202420;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #2f6b32;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: #f7f5ed;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    background: #dce5d2;
+    border-radius: 0 0 80% 0;
+    top: 0;
+    left: 0;
+    opacity: 0.8;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 150px;
+    background: #315437;
+    bottom: -80px;
+    left: 0;
+    border-radius: 50% 50% 0 0;
+}
+
+.hero-content {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    padding: 70px 30px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 70px;
+    line-height: 1.05;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #315f35;
+}
+
+.hero-content h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #555;
+}
+
+.hero-card {
+    background: rgba(255,255,255,0.8);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.profile-circle {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #315f35;
+    margin: 0 auto;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+.hero-card h3 {
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+.hero-card p {
+    color: #315f35;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.primary-btn {
+    background: #315f35;
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid #315f35;
+    color: #315f35;
+}
+
+/* COMMON SECTION */
+.section {
+    padding: 100px 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title p {
+    color: #315f35;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    margin-top: 10px;
+}
+
+/* ABOUT */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.about-info {
+    display: grid;
+    gap: 20px;
+}
+
+.info-box {
+    background: white;
+    padding: 25px;
+    border-left: 5px solid #315f35;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+/* SKILLS */
+.skills-section {
+    background: #eef1e8;
+    max-width: none;
+}
+
+.skills-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.skill-icon {
+    font-size: 35px;
+    color: #315f35;
+}
+
+.skill-card h3 {
+    margin: 10px 0;
+}
+
+/* PROJECTS */
+.projects-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.project-card {
+    background: white;
+    padding: 40px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    border-left: 6px solid #315f35;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.project-card h3 {
+    font-size: 26px;
+    color: #315f35;
+}
+
+.project-card p {
+    color: #555;
+}
+
+/* CONTACT */
+.contact-section {
+    background: #315437;
+    color: white;
+    max-width: none;
+}
+
+.contact-section .section-title p,
+.contact-section .section-title h2 {
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    background: #243d28;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-circle {
+        width: 220px;
+        height: 220px;
+    }
+}
+/* Badge Styling */
+.badge {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+/* Tech Tags */
+.tech-tags {
+    display: flex;
+    gap: 8px;
+    margin: 15px 0 25px 0;
+}
+
+.tech-tags span {
+    background: #eef2f5;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #2e7d32;
+}
+
+/* Hero Buttons Layout */
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.primary-btn {
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 1px solid #2e7d32;
+    color: #2e7d32;
+}
+
+.outline-btn {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #333;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+/* Skills Section Grid Layout */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    padding: 0 20px;
+}
+
+/* Individual Skill Card */
+
+
+.skill-card .icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.skill-card {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-top: 5px solid #2e7d32;
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+.skill-card:hover {
+    background-color: #f4fbf7;
+    border-color: #2e7d32;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(46, 125, 50, 0.15);
+};
+
+
+.skill-card p {
+    font-size: 14px;
+    color: #666666;
+    margin: 0;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Round profile frame-ku background color & styling */
+.hero-img-container, 
+.profile-img-container, 
+.profile-frame,
+.profile-card img {
+    background-color: #e2ece9; /* Light green/teal background */
+    border-radius: 50%;
+    border: 2px solid #2d5a27; /* Dark green border */
+    overflow: hidden;
+}
+/* Profile container/card-oda background colour matha */
+.hero-img-container, 
+.profile-img-container, 
+.profile-card {
+    background-color: white; /* Ithu thaan main white background setting */
+    padding: 20px; /* Optional: Space add panna */
+    border-radius: 20px; /* Optional: Rounded corners retain panna */
+}
+.profile-card,
+.hero-img-container {
+    background-color: #f1f5f9 !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+/* Outer Square Box Background */
+.hero-img-container,
+.profile-card,
+div[class*="profile"],
+div[class*="hero"] > div:last-child {
+    background-color: #eaf1ed !important; /* Professional soft sage background */
+    border: 1px solid #c2d4c8 !important;
+}
+
+/* Inner Circle Frame Background */
+.hero-img-container img,
+.profile-card img,
+.profile-frame,
+div[class*="profile"] img {
+    background-color: #d8e5dd !important; /* Matching inner circle background */
+    border-radius: 50% !important;
+}
+/* Specific selectors for the portrait card elements */
+.hero__profile-card,
+.portfolio-profile-card,
+.profile-card,
+.image-container,
+div[class*="profile"][class*="card"] {
+    background-color: #f1f5f9 !important; /* Professional Soft Slate Gray (Outer Box) - background update code */
+    border: 1px solid #cbd5e1 !important; /* Subtle Border to define the shape */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important; /* Elegant Shadow */
+}
+
+/* Specific selectors for the internal circular portrait border */
+.portrait-frame,
+.profile-img-frame,
+.image-circle,
+.profile-card__img-container,
+div[class*="profile"][class*="frame"] {
+    background-color: #dbeafe !important; /* Soft Light Blue to frame the photo - background update code */
+    border: 3px solid #2d5a27 !important; /* Keeping the original dark green border */
+    border-radius: 50% !important; /* Ensuring it stays a circle */
+}
+
+/* Ensure portrait name and title remain clear */
+.profile-card h3,
+.profile-card h4,
+.profile-card p,
+.profile-card .name,
+.profile-card .title {
+    color: #1e293b !important; /* Deep Blue-Gray for high readability on light background */
+}
+/* Outer Square Card Background */
+.hero-card {
+    background-color: #e2ece9 !important; /* Professional Slate Light Gray/Sage */
+    border: 1px solid #c2d4c8 !important;
+}
+
+/* Inner Circle Background */
+.profile-circle {
+    background-color: #b8d4c8 !important; /* Professional Darker Sage Background */
+    border: 2px solid #2d5a27 !important; /* Dark Green Border */
+}
+/* Standalone Certificates Section Layout */
+#certificates.section {
+    padding: 80px 20px;
+    width: 100%;
+    clear: both;
+}
+
+.certificates-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+}
+
+.certificate-card {
+    background-color: #e2ece9 !important;
+    border: 1px solid #c2d4c8 !important;
+    border-radius: 16px;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
